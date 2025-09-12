@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class PlayerRespawn : MonoBehaviour
+public class PlayerRespawn1 : MonoBehaviour
 {
     [Header("Respawn Settings")]
     public Vector3 respawnPoint;
@@ -37,6 +37,6 @@ public class PlayerRespawn : MonoBehaviour
 
         // Reset velocity so the player stops moving
         if (rb != null)
-            rb.velocity = Vector2.zero;
+            rb.linearVelocity = Vector2.zero;
     }
 }
