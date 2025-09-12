@@ -5,6 +5,39 @@ TextureImporter:
   - first:
       213: 2952325292536353163
     second: EscapeTheLabText_0
+  - first:
+      213: -3425630540315879104
+    second: EscapeTheLabText_1
+  - first:
+      213: -3723306770926410775
+    second: EscapeTheLabText_2
+  - first:
+      213: 8722265290154480122
+    second: EscapeTheLabText_3
+  - first:
+      213: 3292832252395058272
+    second: EscapeTheLabText_4
+  - first:
+      213: -8511856502711266489
+    second: EscapeTheLabText_5
+  - first:
+      213: 4223404051627777140
+    second: EscapeTheLabText_6
+  - first:
+      213: -7791874756048772340
+    second: EscapeTheLabText_7
+  - first:
+      213: 5020227656892975722
+    second: EscapeTheLabText_8
+  - first:
+      213: 6034513934335502549
+    second: EscapeTheLabText_9
+  - first:
+      213: 2235082284494770704
+    second: EscapeTheLabText_10
+  - first:
+      213: 2610172480622316645
+    second: EscapeTheLabText_11
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -37,7 +70,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -51,7 +84,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 16
+  spritePixelsToUnits: 100
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -103,10 +136,10 @@ TextureImporter:
       name: EscapeTheLabText_0
       rect:
         serializedVersion: 2
-        x: 5
-        y: 18
-        width: 54
-        height: 43
+        x: 8
+        y: 46
+        width: 8
+        height: 11
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -117,6 +150,248 @@ TextureImporter:
       bones: []
       spriteID: b81d7032634c8f820800000000000000
       internalID: 2952325292536353163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscapeTheLabText_1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 46
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0491eb06c27b570d0800000000000000
+      internalID: -3425630540315879104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscapeTheLabText_2
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 46
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e3ef110838245cc0800000000000000
+      internalID: -3723306770926410775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscapeTheLabText_3
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 46
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af19060a116bb0970800000000000000
+      internalID: 8722265290154480122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscapeTheLabText_4
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 46
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 064f4f4cc7d72bd20800000000000000
+      internalID: 3292832252395058272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscapeTheLabText_5
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 46
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 743dbc8cb9fcfd980800000000000000
+      internalID: -8511856502711266489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscapeTheLabText_6
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 34
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47c1830cb9b8c9a30800000000000000
+      internalID: 4223404051627777140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscapeTheLabText_7
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 34
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0321674133bdd390800000000000000
+      internalID: -7791874756048772340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscapeTheLabText_8
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 34
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6a82b4a47e6ba540800000000000000
+      internalID: 5020227656892975722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscapeTheLabText_9
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 22
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d866387376eeb350800000000000000
+      internalID: 6034513934335502549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscapeTheLabText_10
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 22
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 012541bee7b940f10800000000000000
+      internalID: 2235082284494770704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscapeTheLabText_11
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 22
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56c4ef5ba02393420800000000000000
+      internalID: 2610172480622316645
       vertices: []
       indices: 
       edges: []
@@ -136,6 +411,17 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       EscapeTheLabText_0: 2952325292536353163
+      EscapeTheLabText_1: -3425630540315879104
+      EscapeTheLabText_10: 2235082284494770704
+      EscapeTheLabText_11: 2610172480622316645
+      EscapeTheLabText_2: -3723306770926410775
+      EscapeTheLabText_3: 8722265290154480122
+      EscapeTheLabText_4: 3292832252395058272
+      EscapeTheLabText_5: -8511856502711266489
+      EscapeTheLabText_6: 4223404051627777140
+      EscapeTheLabText_7: -7791874756048772340
+      EscapeTheLabText_8: 5020227656892975722
+      EscapeTheLabText_9: 6034513934335502549
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
